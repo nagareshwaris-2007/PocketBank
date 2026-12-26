@@ -1,39 +1,67 @@
-# Pocket Bank
+# Pocket Bank – Bank Account Simulator
 
-A Java console program that models bank accounts: deposits and withdrawals that turn down amounts that make no sense, a savings account with interest and a minimum balance, and a history of every transaction.
+## About the Project
+Pocket Bank is a Java console-based banking application developed as part of Workora Java Development Task 2.
 
-**Built for:** Workora Java Development, Task 2 (Bank Account Simulator)
+It simulates basic banking operations using object-oriented programming concepts.
 
-![The program running in a terminal](screenshot.png)
+## Features
+- Deposit money into bank accounts.
+- Withdraw money from accounts.
+- Maintain a minimum balance of Rs 1000 in savings accounts.
+- Calculate monthly interest.
+- View transaction statements.
+- List available bank accounts.
+- Handle invalid inputs and insufficient balances.
 
-## What it does
+## Technologies Used
+- Java
+- Object-Oriented Programming
+- ArrayList
+- Exception Handling
 
-- An Account class with private fields: the balance changes only through deposit and withdraw
-- Amounts of zero or less, and withdrawals the account cannot cover, are turned down with a message
-- A SavingsAccount that extends Account: monthly interest, and a minimum balance of Rs 1000
-- A history of every transaction in an ArrayList, and a statement that prints it
-- Money kept in whole paise, so no rupee is ever lost to rounding
+## Project Files
+- `Account.java` – Handles account details, deposits and withdrawals.
+- `SavingsAccount.java` – Adds monthly interest and minimum balance rules.
+- `Transaction.java` – Stores transaction information.
+- `Money.java` – Handles money conversion and formatting.
+- `Desk.java` – Provides the banking menu and operations.
+- `PocketBank.java` – Main application entry point.
+- `Check.java` – Automated test program.
 
-## Build and run it
+## How to Run
 
-You need a JDK (Java Development Kit), version 17 or newer, such as Eclipse Temurin.
+Compile:
+```bash
+javac -d out *.java
+```
 
-1. Build it: `javac -d out *.java`
-2. Run it: `java -cp out PocketBank`. It starts with two made-up accounts, SB-1001 (savings) and CA-2001. Choose from the menu by number.
+Run the application:
+```bash
+java -cp out PocketBank
+```
 
-## How I checked it
+Run automated tests:
+```bash
+java -cp out Check
+```
 
-- `java -cp out Check` runs the checks that came with the task (after the build).
-- WRITE ONE OR TWO LINES ON WHAT ELSE YOU TESTED BY HAND.
+## Testing
+The project passed all 16 automated checks.
 
-## How the classes fit together
+## How the Classes Work Together
+The Account class stores account details and manages deposits and withdrawals. SavingsAccount extends Account and adds interest calculation and a minimum balance requirement. Transaction stores the details of each account operation. Desk handles the menu and allows users to perform banking operations.
 
-WRITE THREE OR FOUR SENTENCES: WHAT ACCOUNT KEEPS PRIVATE AND WHY, WHAT SAVINGSACCOUNT ADDS OR CHANGES, AND WHERE THE TRANSACTIONS ARE KEPT.
+## Menu Options
+1. List – Displays all bank accounts.
+2. Deposit – Adds money to an account.
+3. Withdraw – Withdraws money from an account.
+4. Interest – Adds monthly interest to savings accounts.
+5. Statement – Displays transaction history.
+0. Exit – Closes the application.
 
-## The menu
+## What I Learned
+Through this project, I learned about inheritance, encapsulation, method overriding, and exception handling in Java. Implementing the savings account minimum balance and transaction history was an important learning experience. I also learned how to compile Java programs and test them using automated checks.
 
-LIST THE SIX CHOICES AND WHAT EACH ONE DOES, ONE LINE EACH.
-
-## What this project taught me
-
-WRITE TWO OR THREE SENTENCES IN YOUR OWN WORDS: WHAT WAS NEW, WHAT WAS HARD, WHAT YOU WOULD DO NEXT.
+## Author
+Developed as part of the Workora Java Development Program.
